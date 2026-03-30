@@ -1,0 +1,4 @@
+# force LF line endings for shell scripts (Linux requires LF, not CRLF)
+*.sh text eol=lf
+*.md text eol=lf
+*.txt text eol=lf

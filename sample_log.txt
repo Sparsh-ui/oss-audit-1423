@@ -1,0 +1,30 @@
+Mar 30 10:01:15 ubuntu systemd[1]: Starting Daily apt download activities...
+Mar 30 10:01:16 ubuntu systemd[1]: Started Daily apt download activities.
+Mar 30 10:02:30 ubuntu kernel: [12345.678] error: CPU temperature above threshold
+Mar 30 10:03:45 ubuntu sshd[2041]: Accepted publickey for user from 192.168.1.5
+Mar 30 10:04:12 ubuntu sshd[2041]: pam_unix(sshd:session): session opened for user
+Mar 30 10:05:00 ubuntu cron[1523]: (root) CMD (/usr/bin/apt-get update)
+Mar 30 10:06:22 ubuntu kernel: [12400.112] warning: disk space running low on /dev/sda1
+Mar 30 10:07:10 ubuntu systemd[1]: ERROR: Failed to start Apache HTTP Server.
+Mar 30 10:07:11 ubuntu systemd[1]: apache2.service: Main process exited, code=exited, status=1/FAILURE
+Mar 30 10:08:00 ubuntu NetworkManager[856]: <info> device (eth0): state change: activated
+Mar 30 10:09:30 ubuntu sudo: user : TTY=pts/0 ; PWD=/home/user ; COMMAND=/usr/bin/apt install git
+Mar 30 10:10:15 ubuntu kernel: [12500.445] error: segfault at 0 ip 00007f3c rsp 00007ffd
+Mar 30 10:11:00 ubuntu systemd[1]: Starting Cleanup of Temporary Directories...
+Mar 30 10:12:22 ubuntu sshd[2100]: error: Authentication failed for invalid user admin
+Mar 30 10:13:05 ubuntu sshd[2100]: warning: repeated login failures from 10.0.0.99
+Mar 30 10:14:00 ubuntu cron[1523]: (root) CMD (/usr/local/bin/backup.sh)
+Mar 30 10:15:30 ubuntu kernel: [12600.778] USB device connected: vendor=0x1234
+Mar 30 10:16:45 ubuntu systemd[1]: ERROR: Failed to mount /mnt/data
+Mar 30 10:17:00 ubuntu systemd-logind[920]: New session 5 of user student.
+Mar 30 10:18:10 ubuntu kernel: [12700.334] warning: memory pressure detected
+Mar 30 10:19:00 ubuntu rsyslogd: [origin software="rsyslogd"] start
+Mar 30 10:20:30 ubuntu sshd[2200]: error: Connection refused from 192.168.1.100
+Mar 30 10:21:15 ubuntu systemd[1]: Reached target Multi-User System.
+Mar 30 10:22:00 ubuntu kernel: [12800.667] error: I/O error on device sdb, sector 4096
+Mar 30 10:23:45 ubuntu cron[1523]: (student) CMD (/home/student/scripts/monitor.sh)
+Mar 30 10:24:30 ubuntu systemd[1]: WARNING: Unit docker.service entered failed state.
+Mar 30 10:25:00 ubuntu kernel: [12900.112] ACPI: Power Button detected
+Mar 30 10:26:15 ubuntu sshd[2300]: Accepted password for student from 192.168.1.10
+Mar 30 10:27:00 ubuntu sudo: student : TTY=pts/1 ; COMMAND=/bin/systemctl restart apache2
+Mar 30 10:28:30 ubuntu kernel: [13000.445] error: Buffer I/O error on device loop0
