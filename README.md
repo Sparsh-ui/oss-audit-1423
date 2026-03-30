@@ -1,10 +1,10 @@
 # The Open Source Audit — OSS Capstone Project
 
-**Student Name:** [Your Name]  
-**Registration Number:** [Your Roll Number]  
-**Chosen Software:** Git  
-**Course:** Open Source Software (Units 1–5)  
-**Date of Submission:** [Date]
+**Student Name:** Sparsh
+**Registration Number:** 1423
+**Chosen Software:** Git
+**Course:** Open Source Software (Units 1–5)
+**Date of Submission:** 30 March 2026
 
 ---
 
@@ -44,8 +44,8 @@ Git was chosen because of its compelling origin story (built when proprietary to
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/[YOUR-USERNAME]/oss-audit-[ROLLNUMBER].git
-   cd oss-audit-[ROLLNUMBER]
+   git clone https://github.com/Sparsh-ui/oss-audit-1423.git
+   cd oss-audit-1423
    ```
 
 2. **Make all scripts executable:**
@@ -110,7 +110,7 @@ Git was chosen because of its compelling origin story (built when proprietary to
 ## Project Structure
 
 ```
-oss-audit-[ROLLNUMBER]/
+oss-audit-1423/
 ├── README.md                          # This file
 ├── script1_system_identity.sh         # System Identity Report
 ├── script2_package_inspector.sh       # FOSS Package Inspector

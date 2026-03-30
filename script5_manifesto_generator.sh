@@ -1,7 +1,7 @@
 #!/bin/bash
 # ============================================================
 # Script 5: The Open Source Manifesto Generator
-# Author: [Your Name] | Course: Open Source Software
+# Author: Sparsh | Course: Open Source Software
 # Purpose: Interactively asks the user three questions and
 #          generates a personalised open-source philosophy
 #          statement, saving it to a .txt file.
